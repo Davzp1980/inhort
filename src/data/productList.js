@@ -90,7 +90,7 @@ export const models = [
   },
   {
     id: 8,
-    title: '«Верона»',
+    title: 'Верона',
     desc: 'Модель з боковою обробкою декоративним кантовим руликом',
     img1: '/img/elegance/elegance1.webp',
     img2: '/img/elegance/elegance2.webp',
