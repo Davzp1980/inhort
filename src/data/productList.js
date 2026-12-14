@@ -90,8 +90,8 @@ export const models = [
   },
   {
     id: 8,
-    title: 'Елеганс',
-    desc: 'Модель з тонкую смужкою яка нашиваєтся по боках та низу штори',
+    title: '«Верона»',
+    desc: 'Модель з боковою обробкою декоративним кантовим руликом',
     img1: '/img/elegance/elegance1.webp',
     img2: '/img/elegance/elegance2.webp',
     img3: '/img/elegance/elegance3.webp',
